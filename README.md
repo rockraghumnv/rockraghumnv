@@ -1,75 +1,51 @@
-<h1 align="center">Hi there, I'm Raghavendra! 👋</h1>
-<h3 align="center">Welcome to my corner of the internet!</h3>
-
-<!--<div align="center">
-    <img src="https://source.unsplash.com/1200x300/?technology,code" alt="Banner or Illustration" width="100%"/>
-    <br/>
-    <img src="https://source.unsplash.com/800x200/?developer,computer" alt="Illustration for Profile" width="100%"/>
-</div>
--->
----
-
-## 🌟 About Me
-- 🎓 **Education**: Master of Computer Applications at Dayananda Sagar University
-- 💬 **Ask me about**: Web Development, Cyber Security, Computer Networking, Linux, Python and Django
-
----
-
-## 💻 **Tech Stack**
-
 <div align="center">
-    <img src="https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-    <img src="https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
-    <img src="https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-    <img src="https://img.shields.io/badge/react-%2361DAFB.svg?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
-    <img src="https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Shell Scripting"/>
-    <img src="https://img.shields.io/badge/linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-    <img src="https://img.shields.io/badge/html-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML"/>
-    <img src="https://img.shields.io/badge/css-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS"/>
-    <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white" alt="Java"/>
-    <img src="https://img.shields.io/badge/docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-    <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-    <img src="https://img.shields.io/badge/apache2-%23D22128.svg?style=for-the-badge&logo=apache&logoColor=white" alt="Apache2"/>
-    <img src="https://img.shields.io/badge/windows_server_2022-%230078D6.svg?style=for-the-badge&logo=windows&logoColor=white" alt="Windows Server 2022"/>
+
+# Hi, I'm Raghavendra Manvi 👋
+
+**Full-Stack & AI Engineer · Python (Django REST, FastAPI) · React / TypeScript · Hybrid RAG & LangGraph · Cyber Security Gold Medalist**
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-rockraghumnv.github.io-0d9488?style=flat-square)](https://rockraghumnv.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Raghavendra_Manvi-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/raghavendra-manvi-375458222)
+[![LeetCode](https://img.shields.io/badge/LeetCode-90+_Solved-FFA116?style=flat-square&logo=leetcode)](https://leetcode.com/u/raghu_mnv/)
+[![Email](https://img.shields.io/badge/Email-manviraghu357@gmail.com-EA4335?style=flat-square&logo=gmail)](mailto:manviraghu357@gmail.com)
+
 </div>
 
 ---
 
-## 📂 Featured Projects
+### 🚀 What I Build
 
-### 🚀 [Airline Management System](https://github.com/rockraghumnv/airline)
-
-The **Airline Management System** is a web-based platform designed to streamline and automate airline operations. Built with Django for the backend and HTML, CSS, and JavaScript for the frontend, the project provides a seamless interface for managing flight operations, passenger bookings, and airline logistics.
-
-### 🌌AI Support Platform
-
-This project is a Django-based platform for managing support tickets, companies, and file uploads, with future integration for AI-powered support agents.
+- **VC Farm RaitaMitra (University of Agricultural Sciences, Mandya · Mar 2026 – Aug 2026):** Freelance Lead AI & Full-Stack Engineer — built and deployed a researcher-approved Kannada-first agricultural advisory platform (**FastAPI, LangGraph, Next.js 15, Pinecone `BAAI/bge-m3` + BM25 + `bge-reranker-v2-m3`, DenseNet121**). Enforced a 2-LLM-call budget per turn, boosted retrieval to **98.2% Hit@3**, and achieved **100% numeric traceability & banned-pesticide recall across 360 products**.
+- **Vortex IQ — Skillsdrome (London, UK – Remote · Apr 2026 – Jul 2026):** Full-Stack & AI Software Development Intern — engineered JWT onboarding for **500+ concurrent registrations** (~40% lower drop-off), **12+ DRF endpoints** (60% fewer invalid errors), **~70% N+1 query elimination** in PostgreSQL, and cached third-party APIs (**<300ms**).
+- **CampusProjects.tech (`Aug 2026 – Oct 2026`):** Architected idempotent Razorpay payments (`select_for_update` + HMAC-SHA256), RS256 GitHub App ephemeral repo delivery, React API integration, and Docker/AWS Lightsail CI/CD rollback.
+- **Patents & Recognition:** Co-inventor on published **Indian Patent (App. No. 202641002145 A)** ([Bloomify](https://github.com/rockraghumnv/bloomify)) · **Karnataka State Gold Medalist** (IndiaSkills 2024 Cyber Security) · **4th Place** at Flipr Labs GenAI Hackathon (Jun 2025).
 
 ---
 
-## 🏆 GitHub Stats
+### 🛠 Tech Stack
 
-<div align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=rockraghumnv&show_icons=true&theme=radical" alt="GitHub Stats" width="400"/>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rockraghumnv&layout=compact&theme=radical" alt="Languages" width="400"/>
-</div>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-    <a href="https://www.linkedin.com/in/raghavendra-manvi-375458222/" target="_blank">
-        <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-    </a>
-    <a href="mailto:manviraghu357@gmail.com" target="_blank">
-        <img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-    </a>
-</div>
+- **Backend & APIs:** Python, Django REST Framework, FastAPI, Node.js / Express (TypeScript), Java 21, PostgreSQL, MySQL, MongoDB, Redis, BullMQ, Celery
+- **AI, RAG & Agents:** LangGraph, LangChain, Model Context Protocol (MCP), Hybrid RAG (`bge-m3`, BM25, CrossEncoder), Pinecone, ChromaDB, pgvector, DenseNet121, Claude & Gemini APIs
+- **Frontend:** React.js, TypeScript, JavaScript (ES6+), Tailwind CSS
+- **Cloud, Security & Testing:** Docker, AWS Lightsail, GitHub Actions CI/CD, Linux, Cisco CCST Networking, JWT (RS256/HS256), OAuth 2.0, Pytest, Jest, Playwright
 
 ---
 
-<div align="center">
-    <img src="https://raw.githubusercontent.com/rockraghumnv/profile-gifs/main/thank-you.gif" alt="Thank You" width="400"/>
-    <p>Thanks for visiting my profile! Feel free to explore and connect. 😊</p>
-</div>
+### 📌 Featured Repositories
+
+| Project | Stack | Highlights |
+|---|---|---|
+| **[bloomify](https://github.com/rockraghumnv/bloomify)** | Django, Gemini AI, Docker | Published Indian Patent (`202641002145 A`) adaptive Bloom's Taxonomy assessment engine |
+| **[eval-sys-rag-](https://github.com/rockraghumnv/eval-sys-rag-)** | Django 5, pgvector, Celery/Redis, React/TS | AI handwritten answer-sheet evaluation with OCR, RAG & 3-pass majority-voted LLM grading |
+| **[email-scheduler](https://github.com/rockraghumnv/email-scheduler)** | TypeScript, React, Express, Prisma, BullMQ, Redis | Distributed rate-limited email campaign scheduler with delayed queues & retries |
+| **[ai-customer-suppport](https://github.com/rockraghumnv/ai-customer-suppport)** | Django 6, DRF, SimpleJWT, ChromaDB | 4th Place Flipr GenAI Hackathon — multi-tenant RAG support & escalation backend |
+| **[hr-identity-sync-dashboard](https://github.com/rockraghumnv/hr-identity-sync-dashboard)** | Node.js, Express, MongoDB, Gemini AI, Jest | AI-powered Joiner/Mover/Leaver identity lifecycle orchestration platform |
+| **[e-cops](https://github.com/rockraghumnv/e-cops)** | Java 21, MySQL 8.0, JDBC | Role-based police & law enforcement case reporting system |
+
+---
+
+### 📜 Certifications
+
+- **Anthropic Academy (Apr 2026):** *Introduction to Model Context Protocol (MCP)* · *Claude Code in Action* · *Building with the Claude API*
+- **Cisco:** *Cisco Certified Support Technician (CCST) — Networking*
+- **Google Cloud:** *Vertex AI Prompt Design* · *Real World AI Applications with Gemini & Imagen*
